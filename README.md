@@ -1,27 +1,25 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="acrade-contributions-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="acrade-contributions-light.svg">
-  <img src="acrade-contributions-light.svg" width="100%" alt="GitHub Contributions">
-</picture>
+<div align="center">
 
-# 💫 About Me:
-🎓 IT student at Posts and Telecommunications Institute of Technology (PTIT), Hanoi.<br><br>💻 Interested in systems programming, native desktop applications, and software engineering.<br><br>🦀 Currently exploring Rust, application architecture, and performance optimization.<br><br>🐧 Linux user with a strong interest in building efficient, minimal, and well-designed software.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Nguyentudung"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="14.832%" alt=""></picture><a href="https://www.facebook.com/nguyen.tu.dung.186523"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="18.426%" alt="facebook"></picture></a><a href="https://www.instagram.com/nguyentudung2k8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="18.836%" alt="instagram"></picture></a><a href="https://www.tiktok.com/@nguyentudung.2k8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="15.488%" alt="tiktok"></picture></a><a href="https://www.youtube.com/@nguyentudung208"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg"><img src="assets/social-4-light.svg" width="17.583%" alt="youtube"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="14.832%" alt=""></picture>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/nguyen.tu.dung.186523) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nguyentudung2k8) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@nguyentudung.2k8) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@nguyentudung208) 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-# 💻 Tech Stack:
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![PocketBase](https://img.shields.io/badge/pocketbase-%23b8dbe4.svg?style=for-the-badge&logo=Pocketbase&logoColor=black) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Nguyentudung&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Nguyentudung&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Nguyentudung&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+<a href="https://github.com/Nguyentudung/ducky"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ducky-dark.svg"><img src="assets/project-ducky-light.svg" width="49%" alt="ducky"></picture></a>&nbsp;<a href="https://github.com/Nguyentudung/veyra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-veyra-dark.svg"><img src="assets/project-veyra-light.svg" width="49%" alt="veyra"></picture></a>
 
----
-[![](https://komarev.com/ghpvc/?username=Nguyentudung&icon=0&color=0)](https://visitcount.itsvg.in)
+<a href="https://github.com/Nguyentudung/Nguyentudung"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nguyentudung-dark.svg"><img src="assets/project-nguyentudung-light.svg" width="49%" alt="Nguyentudung"></picture></a>&nbsp;<a href="https://github.com/Nguyentudung/learn-programing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-learn-programing-dark.svg"><img src="assets/project-learn-programing-light.svg" width="49%" alt="learn-programing"></picture></a>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+
+<a href="https://example.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/Nguyentudung?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
+
+<a href="https://metawka.github.io/expressive-profile/?from=Nguyentudung"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+
+</div>
